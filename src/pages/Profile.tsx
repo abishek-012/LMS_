@@ -8,7 +8,7 @@ const Profile: React.FC = () => {
   const [profileData, setProfileData] = useState({
     name: user?.name || '',
     email: user?.email || '',
-    phone: '9988776655',
+    phone: '9944553322',
     address: 'SSN College Of Engineering, Kalavakkam',
     joinDate: '2023-09-01',
     department: user?.role === 'student' ? 'Computer Science' : user?.role === 'teacher' ? 'Mathematics Department' : 'Administration',
